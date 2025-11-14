@@ -1,0 +1,24 @@
+h1 {
+    text-align: center;
+}
+h2 {
+background-color: grey;
+}
+#parrafoimg {
+margin-left: 100px; margin-right: 100px;
+font-size: 14px;
+margin-top: none; margin-bottom: none;
+text-align: justify;
+}
+.logo1{
+    float: left;
+    margin: 16px;
+}
+.logo2{
+    float: left;
+    margin: 25px;
+}
+*{
+    font-family: sans-serif;
+    margin-left: 70px; margin-right: 70px;
+}
